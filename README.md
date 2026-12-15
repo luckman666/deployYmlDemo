@@ -15,6 +15,3 @@
 全程不用修改.sh文件，只需要修改base.conf和放入你要部署yml即可
 可以使用docker-compose -f ./*.yml ps 查看执行结果
 
-欢迎大家关注我个人的订阅号，会定期分享学习心得，相关案例信息!
-
-![index1](https://github.com/luckman666/devops_kkit/blob/master/gzh.jpg)
